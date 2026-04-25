@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/e8fa4b18bd.js" crossorigin="anonymous"></script>
+    <title>Responsive Online Voting System</title>
+    <style>
+        body {
+            margin:auto;
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #1cbe9e;
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+        }
+        header h1 {
+            margin:auto;
+        }
+        nav {
+            display: flex;
+            justify-content:center;
+            background-color: #2c3e50;
+        }
+        .btn-open-popup {
+            padding: 10px 20px;
+            font-size: 15px;
+            background-color: rgb(243, 134, 9);
+            color: #fff;
+            border: none;
+            border-radius: 8%;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        .container {
+            background-image: url("image2.jpg");
+            background-repeat: no-repeat;
+            background-size:cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .container h2 {
+          font-family :system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          font-size: xx-large;
+          color: #34495e;
+           margin-bottom: 60px;
+          margin-top: 200px; /* Increase this value */
+        }
+        .container p {
+            font-size: larger;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: #555;
+            margin-bottom: 100px;
+            margin-top: 60px;
+            max-width: 600px;
+        }
+        .btn {
+            background-color: #1abc9c;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            margin: 50px;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: #16a085;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            width: 100%;
+            bottom: 0;
+        }
+        /* Media Query for Mobile */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            .container {
+                padding: 20px;
+            }
+            .btn {
+                width: 100%;
+                padding: 10px 0;
+                font-size: 16px;
+            }
+        }
+
+        .language-select {
+            margin: 20px;
+        } 
+   
+
+    </style>
+    
+</head> 
+<body>
+    <header>
+        <h1 id="main-title">Online Voting System</h1>
+        <p id="main-subtitle">Your vote matters. Secure, simple, and fair.</p>
+    </header>
+
+    <nav>
+        <a href="#" id="nav-home">Home</a>
+        <a href="help.html" id="nav-help">Help</a>
+        <a href="about.html" id="nav-about">About Us</a>
+        <a href="contact.html" id="nav-contact">Contact</a>
+        <a href="login.html" id="nav-login">Log In </a>
+    </nav>
+
+    <div class="container">
+        <h2 id="upcoming-election">Upcoming Election: 2024 National Elections</h2>
+        <p id="participate-msg">
+            Participate in the upcoming elections and have your voice heard!
+            Register today and get ready to cast your vote for the candidates that represent your vision for the future.
+        </p>
+        <a href="Registeration.html" class="btn" id="btn-register">Registration</a>
+    </div>
+    // popup login
+    
+    <footer>
+        <p id="footer-msg">Online Voting System &copy; 2024 - All Rights Reserved</p>
+    </footer>
+
+
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Online Voting System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            padding: 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .about-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .about-section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #1abc9c;
+        }
+
+        .about-section p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .features-list {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .feature {
+            flex-basis: 45%;
+            margin-bottom: 20px;
+        }
+
+        .feature h3 {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .team-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-section h2 {
+            font-size: 30px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .team-members {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .team-member {
+            text-align: center;
+            margin-bottom: 30px;
+            flex-basis: 30%;
+            position:"absolute";
+        }
+
+        .team-member img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 3px solid #1abc9c;
+        }
+
+        .team-member h4 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .team-member p {
+            font-size: 16px;
+            color: #777;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .features-list .feature, 
+            .team-members .team-member {
+                flex-basis: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>About Our Voting System</h1>
+        <select class="language-select" id="language-select">
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="hi">Hindi</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <!-- About Section -->
+        <div class="about-section">
+            <h2>About Us</h2>
+            <p>
+                Welcome to the Online Voting System, where your voice matters! We are dedicated to making the voting process secure, reliable, and accessible to everyone. Our platform is designed to make elections easier, faster, and more transparent. We strive to provide a seamless voting experience for both organizers and voters, ensuring the integrity of each vote cast.
+            </p>
+        </div>
+
+        <!-- Features Section -->
+        <div class="about-section">
+            <h2>Why Choose Us?</h2>
+            <div class="features-list">
+                <div class="feature">
+                    <h3>Security</h3>
+                    <p>
+                        Our system uses top-level encryption and security measures to ensure that every vote is protected. We prioritize data privacy and election integrity.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>User Friendly</h3>
+                    <p>
+                        Designed with simplicity in mind, our platform is easy to navigate for all types of users, ensuring that everyone can cast their vote with ease.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>Real-Time Results</h3>
+                    <p>
+                        Our system provides real-time voting results, allowing election organizers to see results as they come in and ensuring complete transparency.
+                    </p>
+                </div>
+                <div class="feature">
+                    <h3>Global Access</h3>
+                    <p>
+                        Our platform supports remote voting from anywhere in the world, allowing participants to vote regardless of their location.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <div class="team-section">
+            <h2 style="margin-bottom: 70px;">Meet Our Team</h2>
+            <div class="team-members">
+                <div class="team-member" style="margin-left: 70px;">
+                    <img src="shruuuu.jpg" alt="Team Member 1">
+                    <h4>Shruti Wadhekar</h4>
+                    <p>Exclusive Team Member 1</p>
+                </div>
+                <div class="team-member">
+                    <img src="saku.jpg" alt="Team Member 2">
+                    <h4>Sakshi khode</h4>
+                    <p> Exclusive Team Member 2</p>
+                </div>
+                <div class="team-member" style="margin-top: 50px;margin-left: 70px;">
+                    <img src="Yamini.jpg" alt="Team Member 3">
+                    <h4>Yamini babhulkar</h4>
+                    <p>Exclusive Team Member 3</p>
+                </div>
+                <div class="team-member" style="margin-top: 50px;">
+                    <img src="sheikh.jpg" alt="Team Member 3">
+                    <h4>Mehwish sheikh</h4>
+                    <p>Exclusive Team Memeber 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Online Voting System &copy; 2024. All Rights Reserved.</p>
+    </footer>
+    <script src="language.js"></script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Online Voting System</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .contact-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-section h2 {
+            font-size: 28px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .contact-info div {
+            flex-basis: 45%;
+            margin-bottom: 20px;
+        }
+
+        .contact-info div h3 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .contact-info div p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .contact-form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h2 {
+            font-size: 28px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form label {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .contact-form input, .contact-form textarea {
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .contact-form button {
+            padding: 12px;
+            font-size: 18px;
+            color: white;
+            background-color: #1abc9c;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #16a085;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-info div {
+                flex-basis: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Contact Us</h1>
+        <select class="language-select" id="language-select">
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="hi">Hindi</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <!-- Contact Info Section -->
+        <div class="contact-section">
+            <h2>Get in Touch</h2>
+            <div class="contact-info">
+                <div>
+                    <h3>Customer Support</h3>
+                    <p>Email: yaminibabhulkar52@gmial.com</p>
+                    <p>Email: mehvishsheikh99@gmail.com</p>
+                    <p>Phone: 1-800-VOTE-NOW (9370189442)</p>
+                    <p>Our customer support team is available 24/7 to assist you with any issues or questions you may have regarding the voting process.</p>
+                </div>
+                <div>
+                    <h3>Technical Support</h3>
+                    <p>Email: sakshikhode21@gmail.com</p>
+                    <p>Email: shrutiwadhekar613@gmail.com</p>
+                    <p>Phone: 1-800-TECH-HELP (9730743336)</p>
+                    <p>For technical difficulties or issues related to the platform, reach out to our technical support team for assistance.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form Section -->
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form action="#" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Your email address" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Online Voting System &copy; 2024. All Rights Reserved.</p>
+    </footer>
+    <script src="language.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & FAQ - Online Voting System</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .faq-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            margin-top: 40px;
+        }
+
+        .faq-section h2 {
+            font-size: 28px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .faq-item h3 {
+            font-size: 20px;
+            margin: 0;
+            color: #333;
+        }
+
+        .faq-item p {
+            font-size: 16px;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .help-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .help-section h2 {
+            font-size: 28px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .help-section p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .faq-item h3 {
+                font-size: 18px;
+            }
+
+            .faq-item p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Help & FAQ</h1>
+        <select class="language-select" id="language-select">
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="hi">Hindi</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <!-- Help Section -->
+        <div class="help-section">
+            <h2>Need Help?</h2>
+            <p>
+                If you are experiencing any issues or have any questions regarding the online voting process, you’ve come to the right place! Below you will find answers to common questions as well as contact information if you need further assistance. We are here to ensure your voting experience is smooth and secure.
+            </p>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>1. How do I register for voting?</h3>
+                <p>
+                    To register for voting, click on the "Register" button on the homepage. Fill in your personal details, such as name, email address, and a password. Once submitted, you will receive a confirmation email. Follow the instructions in the email to complete your registration.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>2. How do I cast my vote?</h3>
+                <p>
+                    Once logged in, navigate to the "Vote" page. Select the candidate or option you want to vote for, and then click the "Submit Vote" button. Your vote will be securely processed and you will receive a confirmation message once your vote is successfully submitted.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>3. Can I change my vote after submission?</h3>
+                <p>
+                    Unfortunately, once your vote has been submitted, it cannot be changed. Please ensure your choice is correct before submitting your vote.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>4. Is my vote anonymous?</h3>
+                <p>
+                    Yes, your vote is completely anonymous. We use encryption to ensure that your vote cannot be traced back to you.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>5. How do I know my vote was counted?</h3>
+                <p>
+                    After you submit your vote, you will receive a confirmation message. You can also check the "Vote History" section of your account to ensure that your vote was successfully recorded.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>6. What should I do if I forget my password?</h3>
+                <p>
+                    If you forget your password, click the "Forgot Password" link on the login page. Enter your email address and follow the instructions to reset your password.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>7. Who can I contact for further help?</h3>
+                <p>
+                    If you need further assistance, please contact our support team via email at support@onlinevoting.com, or call us at 1-800-VOTE-NOW. We are available 24/7 to assist you.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Online Voting System &copy; 2024. All Rights Reserved.</p>
+    </footer>
+    <script src="language.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 20px;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 50%;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Election Results</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Candidate</th>
+                <th>Votes</th>
+            </tr>
+        </thead>
+        <tbody id="results">
+            <!-- Dynamic results will be inserted here -->
+        </tbody>
+    </table>
+    <script>
+        // Predefined list of candidates and votes
+        const candidates = [
+            { candidate_name: "Shruti Wadhekar", vote_count: 20 },
+            { candidate_name: "Sakshi Khode", vote_count: 22 },
+            { candidate_name: "Yamini Babhulkar", vote_count: 23 },
+            { candidate_name: "Mehwish Sheikh", vote_count: 24 }
+        ];
+
+        // Display the candidates in the table
+        const resultsTable = document.getElementById('results');
+        candidates.forEach(result => {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${result.candidate_name}</td>
+                <td>${result.vote_count}</td>
+            `;
+            resultsTable.appendChild(row);
+        });
+    </script>
+</body>
+</html> <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Now - Online Voting System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            width: 90%;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .language-select {
+            display: block;
+            margin: 0 auto 20px auto;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        .candidate-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+            position:"absolute";
+        }
+        .candidate {
+            text-align: center;
+            background: #f8f8f8;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            position:"absolute";
+        }
+        .candidate:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            position:"absolute";
+        }
+        .candidate img {
+            width: 150px;  /* Increased size of images */
+            height: 150px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            object-fit: cover; 
+            position:"absolute"; /* Ensures the image covers the square container without distortion */
+            position:"absolute";
+        }
+        .candidate label {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: #333;
+            position:"absolute";
+        }
+        .candidate input[type="radio"] {
+            margin-top: 10px;
+            position:"absolute";
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .vote-button {
+            width: 100%;
+            padding: 15px;
+            background-color: #1abc9c;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.2s;
+        }
+        .vote-button:hover {
+            background-color: #16a085;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+        .modal-content h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        .modal-content p {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .close-modal {
+            background-color: #1abc9c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .close-modal:hover {
+            background-color: #16a085;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            .vote-button {
+                padding: 12px;
+                font-size: 14px;
+            }
+            .candidate img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Cast Your Vote</h2>
+        <select class="language-select" id="language-select">
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="hi">Hindi</option>
+        </select>
+        <form id="votingForm">
+            <label for="voterName">Your Name</label>
+            <input type="text" id="voterName" name="voterName" placeholder="Enter your name" required>
+
+            <div class="candidate-container">
+                <div class="candidate">
+                    <img src="shruti.jpg" height='300'alt="Candidate 1">
+                    <label for="candidate1"> Shruti Wadekar</label><br>
+                    <input type="radio" name="candidate" value="Candidate 1" id="candidate1" required>
+                </div>
+                <div class="candidate">
+                    <img src="sakshi.jpg" alt="Candidate 2">
+                    <label for="candidate2"> Sakshi Khode</label><br>
+                    <input type="radio" name="candidate" value="Candidate 2" id="candidate2" required>
+                </div>
+                <div class="candidate">
+                    <img src="Yamini.jpg" alt="Candidate 3">
+                    <label for="candidate3"> Yamini Babhulkar</label><br>
+                    <input type="radio" name="candidate" value="Candidate 3" id="candidate3" required>
+                </div>
+                <div class="candidate">
+                    <img src="Mehwish.jpg" alt="Candidate 4">
+                    <label for="candidate4"> Mehwish Sheikh</label><br>
+                    <input type="radio" name="candidate" value="Candidate 4" id="candidate4" required>
+                </div>
+            </div>
+
+            <button type="submit" class="vote-button">Submit Vote</button>
+        </form>
+
+        <footer>
+            <p>Online Voting System &copy; 2024</p>
+        </footer>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="thankYouModal">
+        <div class="modal-content">
+            <h3>Thank You for Voting!</h3>
+            <p>Your vote has been successfully recorded. Every vote makes a difference!</p>
+            <p>Check your email for the confirmation of your vote.</p>
+            <button class="close-modal" id="closeModal">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('votingForm');
+        const modal = document.getElementById('thankYouModal');
+        const closeModal = document.getElementById('closeModal');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();  // Prevent form submission
+
+            const selectedCandidate = document.querySelector('input[name="candidate"]:checked'); // Get selected candidate
+            const voterName = document.getElementById('voterName').value; // Get the name entered by the voter
+
+            if (selectedCandidate && voterName) {
+                // Display success modal
+                modal.style.display = 'flex';
+            } else {
+                // If form data is incomplete, show an error message
+                alert('Please make sure to fill in your name and select a candidate before submitting your vote.');
+            }
+        });
+
+        closeModal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            // Redirect to the home page after the modal is closed
+            window.location.href = "home.html";  // Change 'home.html' to your desired home page URL
+        });
+    </script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Online Voting System</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .policy-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .policy-section h2 {
+            font-size: 28px;
+            color: #1abc9c;
+            margin-bottom: 20px;
+        }
+
+        .policy-section p, .policy-section ul {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .policy-section ul {
+            padding-left: 20px;
+        }
+
+        .policy-section ul li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Privacy Policy</h1>
+        <select class="language-select" id="language-select">
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="hi">Hindi</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <div class="policy-section">
+            <h2>Introduction</h2>
+            <p>
+                At Online Voting System, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, and disclose information that we obtain about users of our voting platform.
+            </p>
+
+            <h2>Information We Collect</h2>
+            <p>We collect various types of information in order to provide and improve our services. This includes:</p>
+            <ul>
+                <li><strong>Personal Information:</strong> When you register for our service, we may collect personal information such as your name, email address, and contact details.</li>
+                <li><strong>Voting Data:</strong> We collect and store your voting choices anonymously to ensure the integrity of the voting process.</li>
+                <li><strong>Technical Data:</strong> We collect information about your device and how you interact with our platform, including your IP address, browser type, and operating system.</li>
+            </ul>
+
+            <h2>How We Use Your Information</h2>
+            <p>Your information is used for the following purposes:</p>
+            <ul>
+                <li>To provide and improve our voting services.</li>
+                <li>To verify your identity and eligibility to vote.</li>
+                <li>To ensure the security and integrity of the voting process.</li>
+                <li>To respond to your inquiries and support requests.</li>
+            </ul>
+
+            <h2>Information Sharing and Disclosure</h2>
+            <p>We do not share your personal information with third parties except in the following circumstances:</p>
+            <ul>
+                <li>With your explicit consent.</li>
+                <li>When required by law or to protect the security of our platform.</li>
+                <li>With trusted service providers who assist us in running our platform, under strict confidentiality agreements.</li>
+            </ul>
+
+            <h2>Data Security</h2>
+            <p>
+                We take data security seriously and implement various measures to protect your personal information from unauthorized access, use, or disclosure. These measures include encryption, secure servers, and limited access to sensitive data.
+            </p>
+
+            <h2>Data Retention</h2>
+            <p>
+                We retain your personal information only as long as necessary to fulfill the purposes for which it was collected and to comply with legal obligations.
+            </p>
+
+            <h2>Your Rights</h2>
+            <p>
+                You have the right to access, correct, or delete your personal information, and to object to certain processing activities. To exercise these rights, please contact us at <strong>privacy@onlinevoting.com</strong>.
+            </p>
+
+            <h2>Changes to This Privacy Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. When we do, we will post the updated policy on our website and notify you of any significant changes.
+            </p>
+
+            <h2>Contact Us</h2>
+            <p>
+                If you have any questions or concerns about this Privacy Policy, please contact us at <strong>privacy@onlinevoting.com</strong> or call us at <strong>1-800-PRIVACY</strong>.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Online Voting System &copy; 2024. All Rights Reserved.</p>
+    </footer>
+    <script src="language.js"></script>
+</body>
+</html>
+<?php include('server.php')?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Online Voting System</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1abc9c, #16a085);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .container {
+            background: #ffffff;
+            color: #333;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            max-width: 450px;
+            width: 100%;
+            
+
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #22a589;
+            font-size: 10%;
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 1rem;
+        }
+
+        input[type="text"]:focus, 
+        input[type="email"]:focus, 
+        input[type="password"]:focus, 
+        input[type="number"]:focus {
+            border-color: #1abc9c;
+            outline:auto;
+        }
+
+        .checkbox-section {
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+
+        .checkbox-section input {
+            margin-right: 10px;
+        }
+
+        .camera-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        video {
+            width: 100%;
+            max-width: 320px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .camera-controls button {
+            background-color: #1abc9c;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .camera-controls button:hover {
+            background-color: #16a085;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 15px;
+            background-color: #1abc9c;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #16a085;
+        }
+
+        .message {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        .message a {
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .message a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            input[type="submit"] {
+                font-size: 1rem;
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Create Your Account</h2>
+        <form id="registrationForm">
+            <?php include('errors.php')?>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Create a password" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" required>
+
+            <label for="voterID">Voter ID</label>
+            <input type="number" id="voterID" name="voterID" placeholder="Enter your voter ID" required>
+
+            <label for="aadhaar">Aadhaar Number</label>
+            <input type="number" id="aadhaar" name="aadhaar" placeholder="Enter your Aadhaar number" required>
+
+            <!-- Face Verification Section -->
+            <div class="camera-section">
+                <h3>Face Verification</h3>
+                <video id="video" autoplay></video>
+                <div class="camera-controls">
+                    <button type="button" id="capturePhoto">Capture Photo</button>
+                </div>
+            </div>
+
+            <!-- Checkbox Section -->
+            <div class="checkbox-section">
+                <input type="checkbox" id="confirmInfo" required>
+                <label for="confirmInfo">I confirm that the information above is correct.</label>
+            </div>
+
+            <input type="submit" value="Register">
+        </form>
+
+        <div class="message">
+            <p>Already registered? <a href="#login">Log in here</a>.</p>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('registrationForm');
+        const video = document.getElementById('video');
+        const captureButton = document.getElementById('capturePhoto');
+
+        // Start video stream for face verification
+        navigator.mediaDevices.getUserMedia({ video: true })
+            .then(function (stream) {
+                video.srcObject = stream;
+            })
+            .catch(function (error) {
+                console.error('Error accessing camera:', error);
+            });
+
+        // Capture photo for face verification
+        captureButton.addEventListener('click', function () {
+            const canvas = document.createElement('canvas');
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            const context = canvas.getContext('2d');
+            context.drawImage(video, 0, 0, canvas.width, canvas.height);
+            alert('Photo captured for face verification!');
+            // You can now send `dataUrl` to a backend service for processing
+        });
+
+        // Form submission
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const voterID = document.getElementById('voterID').value;
+            const aadhaar = document.getElementById('aadhaar').value;
+
+            // Validate Passwords
+            if (password !== confirmPassword) {
+                alert('Passwords do not match.');
+                return;
+            }
+
+            // Validate Aadhaar
+            if (aadhaar.length !== 12) {
+                alert('Invalid Aadhaar number.');
+                return;
+            }
+
+            alert(`Registration Successful!\nName: ${name}\nEmail: ${email}\nVoter ID: ${voterID}\nAadhaar: ${aadhaar}`);
+            window.location.href = "voting.html"; // Redirect to the voting page
+        });
+    </script>
+</body>
+</html>can you add this in single file without any changes 
+
+
+
+
